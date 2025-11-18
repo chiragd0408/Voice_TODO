@@ -43,5 +43,5 @@ def login_user(db: Session, login_data: UserLogin):
         "access_token": token,
         "token_type": "bearer",
         "user_id": user.id,
-        "role": user.role.value   # return string, not Enum
+        "role": user.role.value   
     }
