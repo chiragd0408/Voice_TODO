@@ -33,7 +33,7 @@ def login_user(db: Session, login_data: UserLogin):
     if not user:
         raise HTTPException(status_code=404, detail="User not found")
 
-    if login_data.password != user.password:  # RAW PASSWORD CHECK
+    if login_data.password != user.password:  
         raise HTTPException(status_code=401, detail="Invalid credentials")
 
     # FIX: Convert enum to string
